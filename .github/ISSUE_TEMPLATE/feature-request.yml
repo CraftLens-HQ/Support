@@ -1,0 +1,47 @@
+name: "💡 Feature Request"
+description: Suggest an improvement or a new feature for CraftLens.
+title: "[Feature]: "
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: CraftLens Edition
+      options:
+        - Lite
+        - Pro
+        - Both
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your Suggestion
+      description: What would you like us to add or improve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Why Would This Be Useful?
+      description: How would this feature improve your experience?
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add examples, screenshots or other relevant details.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I understand this request is public and have removed sensitive personal information.
+          required: true
