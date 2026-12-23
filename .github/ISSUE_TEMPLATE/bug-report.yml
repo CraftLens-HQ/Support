@@ -1,0 +1,66 @@
+name: "🐞 Bug Report"
+description: Report a problem with CraftLens.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: CraftLens Edition
+      options:
+        - Lite
+        - Pro
+        - Both
+        - Core / Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Addon Version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the issue you encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open CraftLens
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots and Diagnostics
+      description: Attach screenshots or paste relevant diagnostics, if available.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I understand this report is public and have removed sensitive personal information.
+          required: true
