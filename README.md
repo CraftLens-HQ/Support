@@ -7,10 +7,10 @@ Welcome! Whether you have encountered a bug, have a feature suggestion or want t
 
 ## How can we help?
 
-### [🐞 Report a Bug](https://github.com/CraftLens-HQ/Support/issues/new)
+### [🐞 Report a Bug](https://github.com/CraftLens-HQ/Support/issues/new?template=bug-report.yml)
 Found something that is not working correctly? Let us know.
 
-### [💡 Suggest a Feature](https://github.com/CraftLens-HQ/Support/issues/new)
+### [💡 Suggest a Feature](https://github.com/CraftLens-HQ/Support/issues/new?template=feature-request.yml)
 Have an idea that could improve CraftLens? We would love to hear it.
 
 ### [📋 View Existing Reports](https://github.com/CraftLens-HQ/Support/issues)
